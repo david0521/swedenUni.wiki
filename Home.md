@@ -5,6 +5,7 @@ However, due to the programs taught in English being extremely limited, internat
 Having been an applicant myself in 2022 and studying as a software engineer currently, the project 'Swediversity (스웨대학)' has been created with the intention to help the future Korean applicants. <br>
 
 ## Features and Requirements
+- V 0.1 ([Milestone](https://github.com/david0521/swedenUni/milestones?with_issues=no), [Wiki](https://github.com/david0521/swedenUni/wiki/V-0.1))
 
 ## Resources
 
