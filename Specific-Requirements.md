@@ -24,6 +24,7 @@ FR2.6.3: The system shall show the areas in the city where housing is available.
 FR2.6.4: The system shall display the average waiting time to get an apartment in the city. <br>
 
 ## Requirements Related to User Accounts
+### FR3.1
 FR3.1.1: Admin shall be able to delete user accounts. <br>
 FR3.1.2: Admin shall be able to add new universities to the system. <br>
 FR3.1.3: Admin shall be able to add new programs to the system. <br>
